@@ -147,6 +147,13 @@ Fluxos para entregadores fixos e freelancers, regras de elegibilidade e acompanh
 
 ## Screenshots
 
+### Dashboard operacional / Operational dashboard
+
+![MenuFaz dashboard](assets/screenshots/menufaz-dashboard.png)
+
+Painel operacional do MenuFaz com visão geral da loja, status do turno, fila imediata, entregas, estoque crítico, clientes e alertas ativos.  
+*MenuFaz operational dashboard with store overview, shift status, immediate queue, deliveries, critical stock, customers and active alerts.*
+
 ### Marketplace / descoberta de lojas
 
 ![MenuFaz marketplace](assets/screenshots/menufaz-marketplace-v2.png)
