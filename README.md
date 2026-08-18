@@ -149,7 +149,7 @@ Fluxos para entregadores fixos e freelancers, regras de elegibilidade e acompanh
 
 ### Marketplace / descoberta de lojas
 
-![MenuFaz marketplace](assets/screenshots/menufaz-marketplace.jpg)
+![MenuFaz marketplace](assets/screenshots/menufaz-marketplace-v2.png)
 
 Interface pública do MenuFaz para descoberta de estabelecimentos, categorias e opções de entrega.  
 *Public MenuFaz marketplace for discovering stores, categories and delivery options.*
