@@ -147,9 +147,12 @@ Fluxos para entregadores fixos e freelancers, regras de elegibilidade e acompanh
 
 ## Screenshots
 
-As capturas de tela públicas serão adicionadas progressivamente, preservando informações de clientes, dados internos e configurações sensíveis.
+### Marketplace / descoberta de lojas
 
-*Public screenshots will be added progressively while keeping customer information, internal data and sensitive configuration private.*
+![MenuFaz marketplace](assets/screenshots/menufaz-marketplace.jpg)
+
+Interface pública do MenuFaz para descoberta de estabelecimentos, categorias e opções de entrega.  
+*Public MenuFaz marketplace for discovering stores, categories and delivery options.*
 
 ---
 
